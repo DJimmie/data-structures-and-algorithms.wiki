@@ -8,3 +8,6 @@ This wiki is for keeping documentation and links related to work (practice) with
 
 ## Algorithm Links
 * [Binary Search](https://www.youtube.com/watch?v=zeULw-a7Mw8&t=9s)
+
+## Python Links
+* [Automate the Boring Stuff with Python](https://www.youtube.com/watch?v=1F_OgqRuSdI&list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW)
