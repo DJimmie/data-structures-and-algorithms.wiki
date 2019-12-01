@@ -6,6 +6,7 @@ This wiki is for keeping documentation and links related to work (practice) with
 * [Data Structure Playlist 1](https://www.youtube.com/playlist?list=PL5tcWHG-UPH112e7AN7C-fwDVPVrt0wpV)
 * [Python BubbleSort Sorting Algorithm](https://www.youtube.com/watch?v=AOoGsVayiA4)
 * [Data Structures (Brain Will)](https://www.youtube.com/watch?v=cOfhwxirhUE&list=PLA7BE376E483F4EE4)
+* [Algorithm and Data Structure in Python](https://www.youtube.com/playlist?list=PLPp4GCMxKSjChgjCcrcid31EJEZbrEf0q)
 
 ## Algorithm Links
 * [Binary Search](https://www.youtube.com/watch?v=zeULw-a7Mw8&t=9s)
