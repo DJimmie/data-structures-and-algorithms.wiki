@@ -11,6 +11,7 @@ This wiki is for keeping documentation and links related to work (practice) with
 ## Algorithm Links
 * [Binary Search](https://www.youtube.com/watch?v=zeULw-a7Mw8&t=9s)
 * [Algorithms - Topic](https://www.youtube.com/channel/UCUBTuGagAmYmUV-73HXWq-A/featured)
+* [Algorithm Analysis](https://www.youtube.com/watch?v=4XkHbNi1ZL4&list=PLBhJnyA0V0uIwjJqfFCdomf7LD3_-bA2n)
 
 ## Python Links
 * [Automate the Boring Stuff with Python](https://www.youtube.com/watch?v=1F_OgqRuSdI&list=PL0-84-yl1fUnRuXGFe_F7qSH1LEnn9LkW)
